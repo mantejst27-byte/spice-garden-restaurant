@@ -1,0 +1,299 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Spice Garden - Experience authentic Indian cuisine, delicious food and unforgettable dining.">
+    <meta property="og:title" content="Spice Garden Restaurant">
+    <meta property="og:description" content="Discover authentic Indian cuisine.">
+    <meta property="og:type" content="website">
+    <title>Spice Garden | Premium Indian Restaurant</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar container">
+        <a href="#" class="logo">SPICE<span>GARDEN.</span></a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#reservation">Reservation</a></li>
+            <li><a href="#contact" class="nav-button">Contact Us</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+    <div class="hero-content container">
+        <p class="eyebrow">AUTHENTIC INDIAN CUISINE</p>
+        <h1>Good Food.<br><span>Great Moments.</span></h1>
+        <p class="hero-description">
+            Discover the taste of tradition with our freshly
+            prepared dishes, rich flavours and warm hospitality.
+        </p>
+        <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">Explore Menu</a>
+            <a href="#reservation" class="btn btn-outline">Book a Table</a>
+        </div>
+    </div>
+</section>
+
+<section class="about section container" id="about">
+    <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=900"
+             alt="Indian cuisine served at a restaurant">
+    </div>
+
+    <div class="about-content">
+        <p class="eyebrow">OUR STORY</p>
+        <h2>A Taste of Tradition,<br>Made with Passion.</h2>
+        <p>
+            At Spice Garden, we believe that food brings people
+            together. Our chefs combine traditional Indian recipes
+            with fresh ingredients to create memorable experiences.
+        </p>
+        <p>
+            Every dish is prepared with care, passion and a love
+            for authentic flavours.
+        </p>
+        <a href="#menu" class="text-link">Discover Our Menu →</a>
+    </div>
+</section>
+
+
+<section class="menu-section section" id="menu">
+    <div class="container">
+
+        <div class="section-heading">
+            <p class="eyebrow">MADE WITH PASSION</p>
+            <h2>Explore Our Menu</h2>
+            <p>Discover delicious food prepared with fresh ingredients.</p>
+        </div>
+
+        <div class="menu-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="starter">Starters</button>
+            <button class="filter-btn" data-filter="main">Main Course</button>
+            <button class="filter-btn" data-filter="rice">Rice & Biryani</button>
+            <button class="filter-btn" data-filter="dessert">Desserts</button>
+        </div>
+
+        <div class="menu-grid">
+
+            <article class="menu-card" data-category="starter">
+                <img src="./images/Paneer-Tikka.jpg"
+                     alt="Indian kebab starter">
+                <div class="menu-info">
+                    <span class="dish-category">STARTER</span>
+                    <h3>Paneer Tikka</h3>
+                    <p>Marinated paneer grilled with aromatic spices.</p>
+                    <strong>₹240</strong>
+                </div>
+            </article>
+
+            <article class="menu-card" data-category="main">
+                <img src="./images/Butter-Chicken.jpg"
+                     alt="Butter chicken curry">
+                <div class="menu-info">
+                    <span class="dish-category">MAIN COURSE</span>
+                    <h3>Butter Chicken</h3>
+                    <p>Rich creamy tomato gravy with Indian spices.</p>
+                    <strong>₹320</strong>
+                </div>
+            </article>
+
+            <article class="menu-card" data-category="main">
+                <img src="./images/Shai-Paneer.jpg"
+                     alt="Paneer curry">
+                <div class="menu-info">
+                    <span class="dish-category">MAIN COURSE</span>
+                    <h3>Shahi Paneer</h3>
+                    <p>Soft paneer in a rich traditional gravy.</p>
+                    <strong>₹280</strong>
+                </div>
+            </article>
+
+            <article class="menu-card" data-category="rice">
+                <img src="./images/Chicken-Biryani-Recipe.jpg"
+                     alt="Chicken biryani">
+                <div class="menu-info">
+                    <span class="dish-category">RICE & BIRYANI</span>
+                    <h3>Chicken Biryani</h3>
+                    <p>Fragrant basmati rice with traditional spices.</p>
+                    <strong>₹300</strong>
+                </div>
+            </article>
+
+            <article class="menu-card" data-category="starter">
+                <img src="./images/Special-Samosa.jpg"
+                     alt="Indian samosa">
+                <div class="menu-info">
+                    <span class="dish-category">STARTER</span>
+                    <h3>Special Samosa</h3>
+                    <p>Crispy pastry with a delicious spiced filling.</p>
+                    <strong>₹100</strong>
+                </div>
+            </article>
+
+            <article class="menu-card" data-category="dessert">
+                <img src="./images/Sweet-Special.jpg"
+                     alt="Indian dessert">
+                <div class="menu-info">
+                    <span class="dish-category">DESSERT</span>
+                    <h3>Sweet Special</h3>
+                    <p>A delicious sweet treat to finish your meal.</p>
+                    <strong>₹120</strong>
+                </div>
+            </article>
+
+        </div>
+    </div>
+</section>
+
+
+<section class="gallery section container" id="gallery">
+
+    <div class="section-heading">
+        <p class="eyebrow">OUR AMBIENCE</p>
+        <h2>A Glimpse of Spice Garden</h2>
+        <p>Food, atmosphere and memorable moments.</p>
+    </div>
+
+    <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800"
+             alt="Restaurant dining area">
+
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800"
+             alt="Restaurant dining experience">
+
+        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800"
+             alt="Restaurant interior">
+
+        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=800"
+             alt="Restaurant ambience">
+    </div>
+</section>
+
+
+<section class="features section container">
+    <div class="section-heading">
+        <p class="eyebrow">WHY CHOOSE US</p>
+        <h2>More Than Just Food</h2>
+    </div>
+
+    <div class="feature-grid">
+        <div class="feature-card">
+            <span>✦</span>
+            <h3>Fresh Ingredients</h3>
+            <p>Carefully selected ingredients for every dish.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>♨</span>
+            <h3>Expert Chefs</h3>
+            <p>Food prepared with skill and attention.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>♡</span>
+            <h3>Warm Hospitality</h3>
+            <p>A welcoming experience for every guest.</p>
+        </div>
+    </div>
+</section>
+
+<section class="reservation section" id="reservation">
+    <div class="container reservation-content">
+        <p class="eyebrow">YOUR TABLE AWAITS</p>
+        <h2>Make Your Evening Special</h2>
+        <p>Reserve your table and enjoy a wonderful dining experience.</p>
+
+        
+<form id="reservationForm">
+    <input type="text" id="customerName"
+           placeholder="Your Name" required>
+
+    <input type="tel" id="customerPhone"
+           placeholder="Your Phone Number"
+           pattern="[0-9]{10}" required>
+
+    <input type="date" id="bookingDate" required>
+
+    <select id="guestCount" required>
+        <option value="">Number of Guests</option>
+        <option value="1">1 Guest</option>
+        <option value="2">2 Guests</option>
+        <option value="3">3 Guests</option>
+        <option value="4">4 Guests</option>
+        <option value="5">5 Guests</option>
+        <option value="6">6 Guests</option>
+    </select>
+
+    <button type="submit" class="btn btn-primary">
+        Reserve Through WhatsApp
+    </button>
+</form>
+
+<p id="formMessage" role="status"></p>
+
+
+        <p id="formMessage" role="status"></p>
+    </div>
+</section>
+
+<section class="testimonials section container">
+    <div class="section-heading">
+        <p class="eyebrow">GUEST EXPERIENCES</p>
+        <h2>What Makes Us Special</h2>
+    </div>
+
+    <div class="quote-card">
+        <p>
+            "A beautiful dining experience with delicious food
+            and a welcoming atmosphere."
+        </p>
+        <strong>— Sample Guest Review</strong>
+        <small>Demo testimonial for portfolio presentation</small>
+    </div>
+</section>
+
+<section class="contact section container" id="contact">
+    <p class="eyebrow">VISIT US</p>
+    <h2>Let's Enjoy Great Food Together</h2>
+    <p>Address: Your Restaurant Address, Punjab, India</p>
+    <p>Phone: +91 XXXXX XXXXX</p>
+    <p>Email: hello@example.com</p>
+    <a href="mailto:hello@example.com" class="btn btn-primary">
+        Contact Restaurant
+    </a>
+</section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <h3>SPICE GARDEN.</h3>
+        <p>Made with passion for great food.</p>
+        <p>Website demo by MS Web Solutions</p>
+        <small>© 2026 Spice Garden. Demo project.</small>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
